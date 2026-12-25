@@ -1,4 +1,4 @@
-# MARKDOWN TO HTML
+# MARKDOWN TO DOCX
 A simple, zero-setup browser tool that turns raw Markdown or text into polished technical documentation. 
 
 I built this because copying code and documentation from a browser into clipboard usually strips out all the formatting, colors, and backgrounds. 
